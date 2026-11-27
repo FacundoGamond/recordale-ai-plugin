@@ -1,10 +1,8 @@
-# Assets (TODO)
+# Assets
 
-Brand images are intentionally not included. Add these before submitting to any directory:
+| File | Used by | Notes |
+|------|---------|-------|
+| `logo.png` | OpenAI plugin directory (`interface.logo`) | Recordale app icon, 512×512 PNG |
+| `icon.png` | OpenAI composer icon (`interface.composerIcon`) | Same image, square |
 
-| File | Used by | Requirements |
-|------|---------|--------------|
-| `logo.png` | OpenAI plugin directory (`interface.logo`) | PNG, Recordale logo |
-| `icon.png` | OpenAI composer icon (`interface.composerIcon`) | PNG, square, at least 48px |
-
-Paths are referenced from the root `plugin.json`. Check the current size and format requirements in each directory's submission guide.
+The Recordale name and logo are trademarks of Recordale and are not covered by the repository license.

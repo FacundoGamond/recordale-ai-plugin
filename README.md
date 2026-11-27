@@ -1,4 +1,4 @@
-# Recordale AI plugin (draft)
+# Recordale AI plugin
 
 Connect an AI assistant to [Recordale](https://recordale.com), the platform that helps pharmacies and other businesses bring clients back with automatic WhatsApp reminders and campaigns.
 
@@ -7,7 +7,7 @@ The plugin bundles:
 - the Recordale remote MCP server (`https://recordale.com/mcp`, OAuth sign-in), and
 - three skills that teach the assistant how to use it safely: read the API docs first, explore read-only, explain in plain words what will happen, and act only after the person says OK in the chat.
 
-Status: **draft, not published or submitted anywhere.**
+The same skills work in Claude, ChatGPT/Codex and Gemini.
 
 ## What you can do
 
@@ -48,7 +48,7 @@ skills/                      Shared SKILL.md files (all platforms)
   get-started/
   analyze-sales-and-clients/
   reminders-and-campaigns/
-assets/                      Logo and icon (TODO, see assets/README.md)
+assets/                      Logo and icon
 ```
 
 There are intentionally no hooks and no agents.

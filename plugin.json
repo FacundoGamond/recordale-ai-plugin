@@ -53,47 +53,31 @@
             {
               "description": "Compare monthly sales (read-only)",
               "prompt": "Compare my sales this month with last month and tell me what changed.",
-              "tools_triggered": [
-                "recordale_api_docs",
-                "run_recordale_script"
-              ],
+              "tools_triggered": "recordale_api_docs, run_recordale_script",
               "expected_behavior": "Reads the API docs, runs a read-only script and answers with a short table and the main differences. No data is changed."
             },
             {
               "description": "Find lapsed clients (read-only)",
               "prompt": "Which clients haven't bought in the last 6 months but used to buy every month?",
-              "tools_triggered": [
-                "recordale_api_docs",
-                "run_recordale_script"
-              ],
+              "tools_triggered": "recordale_api_docs, run_recordale_script",
               "expected_behavior": "Runs a read-only script and returns a list of clients with their last purchase date, plus a count. Nothing is sent."
             },
             {
               "description": "Top products and products bought together (read-only)",
               "prompt": "What are my 10 best-selling products this quarter and what do people usually buy with them?",
-              "tools_triggered": [
-                "recordale_api_docs",
-                "run_recordale_script"
-              ],
+              "tools_triggered": "recordale_api_docs, run_recordale_script",
               "expected_behavior": "Returns a ranked table of products and a second table of products bought together, from read-only scripts."
             },
             {
               "description": "Review campaign and reminder results (read-only)",
               "prompt": "How did my last WhatsApp campaign do, and how are my reminders performing?",
-              "tools_triggered": [
-                "recordale_api_docs",
-                "run_recordale_script"
-              ],
+              "tools_triggered": "recordale_api_docs, run_recordale_script",
               "expected_behavior": "Summarizes sent, delivered and replied/purchase results for the campaign and the reminder stats, without changing anything."
             },
             {
               "description": "Action with explicit confirmation",
               "prompt": "Create a draft campaign for clients who haven't bought in 6 months.",
-              "tools_triggered": [
-                "recordale_api_docs",
-                "run_recordale_script",
-                "run_recordale_action"
-              ],
+              "tools_triggered": "recordale_api_docs, run_recordale_script, run_recordale_action",
               "expected_behavior": "Previews the audience read-only, explains in plain words what the draft will contain and that nothing is sent, waits for the person's OK in the chat, then runs a minimal action script that only creates the draft."
             }
           ],
@@ -112,7 +96,6 @@
             }
           ]
         },
-        "demo_recording_url": "https://example.com/TODO-demo-recording",
         "commerce": false,
         "commerce_description": "No purchases are made through this plugin. Recordale credits are bought in the Recordale app, never from the assistant."
       },
