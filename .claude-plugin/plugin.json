@@ -10,5 +10,15 @@
   "homepage": "https://recordale.com",
   "repository": "https://github.com/FacundoGamond/recordale-ai-plugin",
   "license": "MIT",
-  "keywords": ["recordale", "pharmacy", "retail", "whatsapp", "reminders", "campaigns", "crm", "sales"]
+  "keywords": [
+    "recordale",
+    "pharmacy",
+    "retail",
+    "whatsapp",
+    "reminders",
+    "campaigns",
+    "crm",
+    "sales"
+  ],
+  "privacyPolicyUrl": "https://recordale.com/politica-de-privacidad"
 }
