@@ -20,5 +20,8 @@
     "sales",
     "small-business"
   ],
-  "privacyPolicyUrl": "https://recordale.com/politica-de-privacidad"
+  "privacyPolicyUrl": "https://recordale.com/politica-de-privacidad",
+  "documentationUrl": "https://recordale.com/tutoriales/conectar-asistentes-ia",
+  "supportUrl": "https://recordale.com/preguntas-frecuentes",
+  "termsOfServiceUrl": "https://recordale.com/terminos-y-condiciones"
 }
