@@ -1,0 +1,14 @@
+{
+  "name": "recordale",
+  "version": "0.1.0",
+  "description": "Connect Claude to Recordale: analyze sales and clients, review reminders and campaigns, and act on them with your explicit approval.",
+  "author": {
+    "name": "Recordale",
+    "email": "support@recordale.com",
+    "url": "https://recordale.com"
+  },
+  "homepage": "https://recordale.com",
+  "repository": "https://github.com/FacundoGamond/recordale-ai-plugin",
+  "license": "MIT",
+  "keywords": ["recordale", "pharmacy", "retail", "whatsapp", "reminders", "campaigns", "crm", "sales"]
+}
