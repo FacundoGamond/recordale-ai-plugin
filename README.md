@@ -1,6 +1,6 @@
 # Recordale AI plugin
 
-Connect an AI assistant to [Recordale](https://recordale.com), the platform that helps pharmacies and other businesses bring clients back with automatic WhatsApp reminders and campaigns.
+Connect an AI assistant to [Recordale](https://recordale.com), the platform that helps businesses of any kind bring clients back with automatic WhatsApp reminders and campaigns.
 
 The plugin bundles:
 

@@ -1,11 +1,11 @@
 ---
 name: get-started
-description: Onboarding and core rules for using Recordale (pharmacy and retail clients, sales, products, WhatsApp reminders, campaigns, credits) through its MCP tools. Use first whenever the person mentions Recordale, connects it, or asks anything about their clients, sales, reminders or campaigns; it explains the read, confirm, act flow and how to pick an account.
+description: Onboarding and core rules for using Recordale (clients, sales, products, WhatsApp reminders, campaigns, credits) through its MCP tools. Use first whenever the person mentions Recordale, connects it, or asks anything about their clients, sales, reminders or campaigns; it explains the read, confirm, act flow and how to pick an account.
 ---
 
 # Get started with Recordale
 
-Recordale is a platform for pharmacies and other businesses (pet stores and similar). It keeps clients, sales and products, creates reminders so customers come back to repurchase, runs WhatsApp campaigns, has a shared inbox, and charges credits per WhatsApp message sent.
+Recordale is a platform for any kind of business that sells products or services to repeat customers. It keeps clients, sales and products, creates reminders so customers come back to repurchase, runs WhatsApp campaigns, has a shared inbox, and charges credits per WhatsApp message sent.
 
 **Reply in the language the person writes in** (most users write Spanish). Talk like to a shop owner: short, plain, no jargon, no code unless asked.
 

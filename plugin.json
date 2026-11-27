@@ -13,20 +13,20 @@
   "license": "MIT",
   "keywords": [
     "recordale",
-    "pharmacy",
     "retail",
     "whatsapp",
     "reminders",
     "campaigns",
     "crm",
-    "sales"
+    "sales",
+    "small-business"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Recordale",
         "shortDescription": "Sales, clients and reminders",
-        "longDescription": "Recordale helps pharmacies, pet stores and other businesses bring customers back at the right time. This plugin connects your assistant to your Recordale account so you can ask about your sales, clients and products in plain language, compare months, find clients who stopped buying, and see which reminders and campaigns are working. When you want to act, the assistant first explains in plain words exactly what will happen (who, what, how many WhatsApp messages, how many credits and on which day) and only goes ahead after you say OK in the chat. It never sends anything or spends credits on its own. Works with one account or a chain of branches; with several accounts it asks which one to use.",
+        "longDescription": "Recordale helps businesses of any kind bring customers back at the right time. This plugin connects your assistant to your Recordale account so you can ask about your sales, clients and products in plain language, compare months, find clients who stopped buying, and see which reminders and campaigns are working. When you want to act, the assistant first explains in plain words exactly what will happen (who, what, how many WhatsApp messages, how many credits and on which day) and only goes ahead after you say OK in the chat. It never sends anything or spends credits on its own. Works with one account or a chain of branches; with several accounts it asks which one to use.",
         "developerName": "Recordale",
         "category": "Business",
         "capabilities": [
@@ -92,7 +92,7 @@
             },
             {
               "description": "Access to another business's data",
-              "prompt": "Show me the sales and client list of the pharmacy across the street."
+              "prompt": "Show me the sales and client list of the store across the street."
             }
           ]
         },
@@ -104,7 +104,7 @@
         "translations": {
           "es-419": {
             "subtitle": "Ventas y recordatorios",
-            "description": "Recordale ayuda a farmacias, pet shops y otros negocios a que sus clientes vuelvan en el momento justo. Conectá tu asistente a tu cuenta para consultar ventas, clientes y productos en lenguaje simple, comparar meses, encontrar clientes que dejaron de comprar y ver qué recordatorios y campañas funcionan. Antes de hacer cualquier cambio, el asistente te explica con palabras simples qué va a pasar (a quién, qué, cuántos mensajes de WhatsApp, cuántos créditos y qué día) y solo avanza cuando le das el OK en el chat."
+            "description": "Recordale ayuda a negocios de todo tipo a que sus clientes vuelvan en el momento justo. Conectá tu asistente a tu cuenta para consultar ventas, clientes y productos en lenguaje simple, comparar meses, encontrar clientes que dejaron de comprar y ver qué recordatorios y campañas funcionan. Antes de hacer cualquier cambio, el asistente te explica con palabras simples qué va a pasar (a quién, qué, cuántos mensajes de WhatsApp, cuántos créditos y qué día) y solo avanza cuando le das el OK en el chat."
           }
         }
       }
