@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "recordale",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Connect your AI assistant to Recordale: analyze sales and clients, review reminders and campaigns, and act on them with your explicit approval.",
   "author": {
     "name": "Recordale",
@@ -28,7 +28,7 @@
         "shortDescription": "Sales, clients and reminders",
         "longDescription": "Recordale helps businesses of any kind bring customers back at the right time. This plugin connects your assistant to your Recordale account so you can ask about your sales, clients and products in plain language, compare months, find clients who stopped buying, and see which reminders and campaigns are working. When you want to act, the assistant first explains in plain words exactly what will happen (who, what, how many WhatsApp messages, how many credits and on which day) and only goes ahead after you say OK in the chat. It never sends anything or spends credits on its own. Works with one account or a chain of branches; with several accounts it asks which one to use.",
         "developerName": "Recordale",
-        "category": "Business",
+        "category": "Productivity",
         "capabilities": [
           "Read",
           "Write"
