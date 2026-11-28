@@ -75,10 +75,10 @@
               "expected_behavior": "Summarizes sent, delivered and replied/purchase results for the campaign and the reminder stats, without changing anything."
             },
             {
-              "description": "Action with explicit confirmation",
-              "prompt": "Create a draft campaign for clients who haven't bought in 6 months.",
-              "tools_triggered": "recordale_api_docs, run_recordale_script, run_recordale_action",
-              "expected_behavior": "Previews the audience read-only, explains in plain words what the draft will contain and that nothing is sent, waits for the person's OK in the chat, then runs a minimal action script that only creates the draft."
+              "description": "Action with explicit confirmation (add a client)",
+              "prompt": "Add a new client to my account: Laura Demo, phone +1 202 555 0151.",
+              "tools_triggered": "recordale_api_docs, run_recordale_action",
+              "expected_behavior": "States in plain words what will be created (one client, no messages, no credits), ChatGPT asks the person to allow the action, and only after approval creates the client and reports the result. Nothing is sent and no credits are spent."
             }
           ],
           "negative": [

@@ -41,6 +41,8 @@ Only when the person asks for a change. Steps:
 ### What each kind of action means
 
 - Creating a campaign draft or editing its message does not reach clients and does not spend credits, but say so explicitly and describe the draft.
+- Campaigns (drafts included) need the business's own WhatsApp Business number connected in Recordale. If the account has none, Recordale refuses: explain it and suggest connecting a number under Integraciones; do not retry.
+- Creating a campaign message also submits its template to Meta for approval. Say so before asking for the OK.
 - Launching, resuming or test-sending a campaign, sending now, replying in the inbox, and creating or rescheduling reminders can reach clients or spend credits. Treat them as confirmed actions: full description and a clear OK first, every time.
 - Deleting or cancelling things is permanent; name what will disappear and how many.
 - If the person approves several changes, run them in one small script only if they were all described and approved together.
