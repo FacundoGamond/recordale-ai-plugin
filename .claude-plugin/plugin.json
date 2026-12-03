@@ -1,6 +1,6 @@
 {
   "name": "recordale",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Connect Claude to Recordale: analyze sales and clients, review reminders and campaigns, and act on them with your explicit approval.",
   "author": {
     "name": "Recordale",

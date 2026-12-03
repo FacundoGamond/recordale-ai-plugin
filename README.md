@@ -48,7 +48,7 @@ skills/                      Shared SKILL.md files (all platforms)
   get-started/
   analyze-sales-and-clients/
   reminders-and-campaigns/
-assets/                      Logo and icon
+scripts/build-openai-zip.sh  Builds the OpenAI upload ZIP (adds logo/icon from recordale.com)
 ```
 
 There are intentionally no hooks and no agents.
